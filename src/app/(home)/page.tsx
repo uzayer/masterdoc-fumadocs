@@ -76,7 +76,7 @@ export default function HomePage() {
       <section className="mt-12 rounded-xl border border-fd-border bg-fd-card p-5">
         <SectionHeading>Now · Atlas</SectionHeading>
         <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-fd-card-foreground">
-          <li>About half of the app&apos;s commits since joining in July 2026</li>
+          <li>About half of the app&apos;s commits since joining in June 2026</li>
           <li>Built the docs site and the tutorial playlist</li>
           <li>Built and open-sourced the design system, @tryatlas/design</li>
           <li>9k+ GitHub stars, open source under Apache 2.0</li>
